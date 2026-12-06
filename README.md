@@ -1,4 +1,4 @@
-# Joshua Romero Silvestre
+# Joshua Silvestre
 
 **4th-Year BS Information Technology Student · Frontend Web Developer**  
 Candaba, Pampanga, Philippines · Open for **600-hour OJT / Internship** (Remote, Hybrid, or On-site)
